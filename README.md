@@ -6,6 +6,7 @@
 
 [![itpeasy](https://img.shields.io/badge/itpeasy-AI--native%20HMI%20design-2563eb?style=flat-square)](https://github.com/zhiliaooo/itpeasy)
 [![IFAEasy](https://img.shields.io/badge/IFAEasy-PLC%20ST%20toolchain-7c3aed?style=flat-square)](https://github.com/zhiliaooo/IFAEasy)
+[![blog](https://img.shields.io/badge/blog-AI%20%2B%20PLC%20notes-059669?style=flat-square)](https://github.com/zhiliaooo/blog)
 
 </div>
 
@@ -36,6 +37,14 @@
 - **内置 Skill**：`ifaeasy-st` 告诉 AI 什么场景用复合工具、什么场景用基础工具
 
 `Python` · `MCP` · `PLC` · `Structured Text` · `Inovance iFA Evolution`
+
+---
+
+## 📝 最近的 Blog
+
+- `2026-12-25` · [为什么我坚持把 PLC 程序投影成纯文本，再交给 AI](https://github.com/zhiliaooo/blog/blob/main/posts/%E5%85%B3%E4%BA%8EAI%E5%86%99PLC%E7%9A%84%E4%B8%80%E7%82%B9%E6%83%B3%E6%B3%95.md)
+
+更多随笔与工程思考见 👉 [zhiliaooo/blog](https://github.com/zhiliaooo/blog)
 
 ---
 
